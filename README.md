@@ -51,6 +51,7 @@ gastos-streamlit/
 ├── requirements.txt            # dependências
 ├── README.md
 ├── .gitignore
+├── LICENSE
 └── exemplos/
     └── gastos_exemplo.csv      # CSV de teste com erros propositais
 ```
