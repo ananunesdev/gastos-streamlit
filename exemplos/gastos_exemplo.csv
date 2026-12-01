@@ -1,0 +1,9 @@
+Data;Categoria;Descrição;Valor
+02/11/2026;Saúde;Farmácia;R$ 89,90
+05/11/2026;alimentação;Padaria;32,50
+05/11/2026;alimentação;Padaria;32,50
+09/11/2026;Educação;Curso online;1.250,00
+11/11/2026;Viagem;Passagem;300.75
+data-invalida;Lazer;Linha com data inválida;50
+14/11/2026;Lazer;Linha com valor inválido;abc
+16/11/2026;Transporte;Linha com valor negativo;-20
